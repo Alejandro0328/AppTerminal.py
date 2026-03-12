@@ -1,6 +1,4 @@
-Aquí tienes la documentación completa y profesional para tu proyecto, estructurada para resaltar tanto la calidad del software como el proceso de co-creación con Inteligencia Artificial.
 
----
 
 # 🚀 Nexus Inventory: Gestión de Activos de Próxima Generación
 
